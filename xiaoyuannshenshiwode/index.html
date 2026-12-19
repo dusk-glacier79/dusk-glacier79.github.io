@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校园女神是我的人形马桶_青春校园浪漫轻松日常_治愈系校园生活</title>
+<meta name="description" content="校园女神是我的人形马桶：记录青春校园里轻松幽默的日常点滴，分享治愈系校园生活、校园女神人物解析与都市青春心情故事。">
+<meta name="keywords" content="校园女神是我的人形马桶,青春校园,校园女神,治愈日常,轻松校园生活">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#4f46e5">
+<meta property="og:title" content="校园女神是我的人形马桶_青春校园浪漫轻松日常">
+<meta property="og:description" content="轻松幽默的青春校园日常，记录校园里那些治愈又充满笑意的瞬间。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --primary:#4f46e5;
+  --primary-dark:#3730a3;
+  --primary-light:#eef2ff;
+  --accent:#f59e0b;
+  --accent-soft:#fef3c7;
+  --ink:#1f2233;
+  --ink-soft:#555b76;
+  --line:#e3e6f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 4px 18px rgba(46,49,86,.08);
+  --shadow-lg:0 14px 40px rgba(46,49,86,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* 顶部 */
+.top-bar{
+  background:linear-gradient(90deg,var(--primary-dark),var(--primary) 55%,#6d5cf5);
+  color:#eef0ff;font-size:.82rem;letter-spacing:.02em;
+}
+.top-bar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap;}
+
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.01em;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));flex:none;}
+nav.main-nav{display:flex;align-items:center;gap:.2rem;}
+nav.main-nav a{
+  padding:.5rem .82rem;border-radius:10px;font-size:.94rem;font-weight:500;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--primary-light);color:var(--primary-dark);outline:none;}
+nav.main-nav a.active{background:var(--primary-light);color:var(--primary-dark);}
+.nav-toggle{
+  display:none;background:var(--primary-light);border:1px solid var(--line);color:var(--primary-dark);
+  width:44px;height:42px;border-radius:11px;font-size:1.2rem;align-items:center;justify-content:center;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,#e6e2ff 0%,transparent 60%),
+    radial-gradient(900px 400px at 0% 110%,#ffeccf 0%,transparent 62%),
+    linear-gradient(180deg,#ffffff,#f7f8fc);
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--accent-soft);color:#8a5a00;
+  font-size:.8rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative;}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-soft);max-width:38em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.28);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary-dark);}
+.btn-ghost:hover{border-color:var(--primary);box-shadow:var(--shadow);transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1rem .9rem;
+  background:linear-gradient(180deg,transparent,rgba(20,22,45,.78));color:#fff;font-size:.85rem;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;box-shadow:var(--shadow);}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--primary);}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+
+/* 通用 section */
+section{padding:3.6rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.9rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.2rem 0 .5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--primary);text-transform:uppercase;
+}
+
+/* 搜索与筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem;box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:var(--primary-light);border-radius:10px;padding:.35rem .7rem;}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.93rem;width:100%;padding:.4rem 0;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a90ad;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.85rem;
+  color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(79,70,229,.25);}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:14px;border:1px dashed var(--line);}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfd3ef;}
+.card figure{margin:0;overflow:hidden;}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.76rem;color:var(--ink-soft);}
+.badge{background:var(--accent-soft);color:#8a5a00;border-radius:6px;padding:.12rem .5rem;font-weight:700;}
+.card h3{font-size:1.06rem;margin:0;line-height:1.5;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px solid var(--line);padding-top:.75rem;margin-top:.35rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--ink-soft);transition:all .18s;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.like-btn.liked{background:#ffe6ec;border-color:#f7a1b7;color:#c2185b;font-weight:700;}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.fav-btn{
+  background:none;border:0;font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+  transition:color .18s;
+}
+.fav-btn:hover{color:var(--accent);}
+.fav-btn.faved{color:var(--accent);font-weight:700;}
+
+/* 人物栏目 */
+.people{background:linear-gradient(180deg,#ffffff,#f2f1ff);}
+.people-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.person{
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.person img{width:132px;height:132px;object-fit:cover;border-radius:14px;}
+.person h3{margin:.1rem 0 .35rem;font-size:1.02rem;}
+.person .role{font-size:.78rem;color:var(--primary);font-weight:700;margin-bottom:.4rem;}
+.person p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* 时间线 */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:1.05rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:var(--primary);box-shadow:var(--shadow);}
+.tl-date{font-weight:800;color:var(--primary);font-size:.95rem;}
+.tl-item h3{margin:0 0 .3rem;font-size:1rem;}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-3px;}
+.faq-q .ico{transition:transform .25s;color:var(--primary);font-size:1.1rem;flex:none;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem;}
+
+/* 新闻订阅/互动 */
+.subscribe{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 60%,#7c6cf7);
+  color:#fff;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.subscribe h2{margin:.3rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.subscribe p{color:#dcdcff;margin:0;font-size:.94rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 180px;border:0;border-radius:11px;padding:.8rem 1rem;font-size:.92rem;outline:none;color:var(--ink);
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(245,158,11,.55);}
+.sub-form button{
+  border:0;background:var(--accent);color:#42280a;font-weight:800;border-radius:11px;padding:.8rem 1.5rem;
+  font-size:.92rem;transition:filter .18s,transform .18s;
+}
+.sub-form button:hover{filter:brightness(1.06);transform:translateY(-2px);}
+.sub-msg{font-size:.85rem;color:#ffe9b8;margin-top:.7rem;min-height:1.2em;}
+
+/* 举报/弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,25,48,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;width:min(440px,100%);padding:1.6rem;box-shadow:var(--shadow-lg);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin:0 0 .4rem;font-size:1.1rem;}
+.modal p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft);}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:11px;padding:.7rem;font-size:.9rem;
+  font-family:inherit;resize:vertical;min-height:84px;outline:none;
+}
+.modal textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-light);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.75rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-4px);background:var(--primary-dark);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+/* 页脚 */
+footer.site-foot{background:#1b1e33;color:#c3c7e0;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+footer p{font-size:.88rem;margin:0 0 .8rem;line-height:1.8;color:#a9aecb;}
+footer li{margin-bottom:.5rem;font-size:.88rem;}
+footer li a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{border-top:1px solid #2e3350;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8b91ad;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{order:-1;}
+  .people-grid{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1rem 1rem;display:none;
+    box-shadow:var(--shadow-lg);
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:.72rem .6rem;border-radius:10px;}
+  .head-inner{position:relative;}
+  .cards{grid-template-columns:1fr;}
+  .hero{padding:2.6rem 0 2.4rem;}
+  .hero-stats{grid-template-columns:1fr;}
+  .person{grid-template-columns:96px 1fr;}
+  .person img{width:96px;height:96px;}
+  .tl-item{grid-template-columns:1fr;gap:.3rem;}
+  .subscribe{padding:1.8rem;border-radius:18px;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .top-bar .wrap{font-size:.75rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="wrap">
+    <span>校园女神是我的人形马桶 · 青春校园生活记录</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>校园女神是我的人形马桶</a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#stories">日常手记</a>
+      <a href="#people">人物志</a>
+      <a href="#timeline">校园历</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">✦ 青春校园 · 轻松治愈</span>
+        <h1 id="hero-title">校园女神是我的人形马桶：把<em>校园日常</em>过成一部轻喜剧</h1>
+        <p class="lead">在图书馆的第三排、在教学楼到食堂的那条林荫道上，总有些瞬间让人忍不住笑出声。这里记录的是校园里那些被反复提起的日常片段——有细碎的温柔，有笨拙的默契，也有属于青春期的荒诞幽默。校园女神是我的人形马桶，是一句玩笑，也是一份对青春校园生活的轻松注解。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn btn-primary">浏览日常手记 →</a>
+          <a href="#people" class="btn btn-ghost">认识校园上的人物</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>篇校园日常记录</span></div>
+          <div><strong>36</strong><span>位常驻校园人物</span></div>
+          <div><strong>4.9</strong><span>读者平均心情分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=70" alt="校园女神与同学在放学后的林荫道上边走边聊天的青春校园场景" loading="eager" width="1000" height="750">
+        <figcaption>放学后的林荫道，是校园日常里最容易被记住的一段路。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Notes</span>
+        <h2 id="stories-title">日常手记：校园女神是我的人形马桶的那些轻松片段</h2>
+        <p>不必宏大，也不必煽情。校园生活的质感往往藏在最普通的课间十分钟里。下面这些手记，按题材做了归类，你可以搜索关键词，或直接点选感兴趣的标签。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="search-box" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索手记标题或内容，例如：课间、食堂、图书馆" autocomplete="off">
+        </label>
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="课间" type="button">课间</button>
+        <button class="chip" data-filter="食堂" type="button">食堂</button>
+        <button class="chip" data-filter="图书馆" type="button">图书馆</button>
+        <button class="chip" data-filter="社团" type="button">社团</button>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的校园手记，换一个关键词试试看。</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-tags="课间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=70" alt="课间十分钟教学楼走廊上同学交流的校园日常画面" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">课间</span><span>2026-11-28</span></div>
+            <h3>课间十分钟，是一天里最长的十分钟</h3>
+            <p>铃声响起的瞬间，走廊像被打开的抽屉。有人奔向小卖部，有人趴在栏杆上晒太阳，校园女神的座位旁总会多出两三个来借橡皮的人。这种荒诞的忙碌，恰恰是校园生活最真实的节奏。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="86">♡ <span class="num">86</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这篇手记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="食堂">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?auto=format&fit=crop&w=800&q=70" alt="校园食堂午餐时段排队打饭的热闹场景" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">食堂</span><span>2026-11-25</span></div>
+            <h3>食堂窗口前的五分钟，胜过一堂课</h3>
+            <p>十二点零五分，所有耐心都集中到了打饭窗口。谁先拿到餐盘，谁就有资格占据靠窗的那张桌子。校园女神总能用一句“帮我带一份”换来半条队伍的通行证，这大概是校园里效率最高的社交。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="124">♡ <span class="num">124</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这篇手记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="图书馆">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="安静的校园图书馆自习桌与学生翻阅书本的近景" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">图书馆</span><span>2026-11-21</span></div>
+            <h3>图书馆第三排，安静得像另一个世界</h3>
+            <p>翻页声、笔尖声、空调的低鸣，组成校园里最温和的白噪音。有人在为期末复习，有人在为社团写策划，也有人只有坐在这里才能把一句话写完。图书馆从不要求你上进，它只是提供一个可以安静待着的理由。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="73">♡ <span class="num">73</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这篇手记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社团">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="学生社团活动室里几人围坐讨论策划的校园生活场景" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">社团</span><span>2026-11-18</span></div>
+            <h3>社团招新那天，整个操场都在热闹</h3>
+            <p>操场上摆满折叠桌，海报被风吹得哗哗响。校园女神所在的摄影社摊位前排了最长的一条队，而隔壁的书法社只有社长一个人认真地写着毛笔字。热闹与冷清并存，是校园社团最坦率的模样。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="151">♡ <span class="num">151</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这篇手记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="课间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="放学后同学们在校园长椅上讨论作业的轻松画面" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">课间</span><span>2026-11-14</span></div>
+            <h3>放学后的长椅，是最够用的社交场所</h3>
+            <p>两条长椅，一瓶没喝完的饮料，就能支撑起一场关于周末去哪里的严肃讨论。校园女神把手机相册翻到最后一张，说这是她最喜欢的校园角落。于是这张照片在群里被转发了整整一周。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="98">♡ <span class="num">98</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这篇手记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="食堂">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=70" alt="校园门口小吃摊热气腾腾的夜宵生活场景" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">食堂</span><span>2026-11-09</span></div>
+            <h3>夜宵摊的灯光，比教室的更亮</h3>
+            <p>晚上九点半，校门口的小摊准时点亮。烤肠、热豆浆、关东煮，香味沿着人行道扩散。晚自习下课的人群在这里短暂停留，把一天的疲惫交给一碗热汤。校园生活的温柔，常常落在这些具体的小事上。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="112">♡ <span class="num">112</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这篇手记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="people" class="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Campus Figures</span>
+        <h2 id="people-title">人物志：校园女神和她们身边的人</h2>
+        <p>每一段校园生活都由具体的人组成。他们未必耀眼，却让日常变得可辨认。这里收录几位常被提起的校园人物，他们的故事构成了“校园女神是我的人形马桶”这个主题下最鲜活的部分。</p>
+      </div>
+
+      <div class="people-grid">
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=70" alt="校园女神林知夏在阳光下的微笑肖像" loading="lazy" width="400" height="400">
+          <div>
+            <h3>林知夏</h3>
+            <div class="role">校园女神 · 摄影社社长</div>
+            <p>她总背着相机，把走廊、操场和食堂窗口都拍成风景。被同学戏称“校园女神是我的人形马桶”，她并不在意，反而笑着把这句话写进了社团横幅。她相信，被轻松谈论才是校园里最自在的关系。</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="校园里负责社团后勤的男生陈屿在教室窗边的照片" loading="lazy" width="400" height="400">
+          <div>
+            <h3>陈屿</h3>
+            <div class="role">社团后勤 · 沉默的靠谱担当</div>
+            <p>搬桌子、借场地、修投影仪，几乎所有麻烦事都会先找他。他话不多，但每次活动结束都最后一个走。校园女神说，真正的校园英雄不是站在台上的人，而是让台上能站得住的人。</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=70" alt="校园广播站主持人苏禾在麦克风前的校园人物照片" loading="lazy" width="400" height="400">
+          <div>
+            <h3>苏禾</h3>
+            <div class="role">校园广播站 · 午后点歌主持人</div>
+            <p>每天下午三点四十，她的声音会准时出现在全校的喇叭里。点歌单里有生日祝福、道歉留言，也有无理由的随机歌曲。她说校园生活最珍贵的地方，是有人愿意为一件小事认真写一张纸条。</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=400&q=70" alt="校园摄影社新成员周牧拿着相机在操场上的照片" loading="lazy" width="400" height="400">
+          <div>
+            <h3>周牧</h3>
+            <div class="role">摄影社新人 · 记录日常的旁观者</div>
+            <p>他习惯躲在人群后面按快门，拍下的多是背影和侧脸。他有一个本子，专门记录校园里“看起来没什么意义但会想起来”的瞬间。对他来说，校园女神的笑和食堂阿姨多给的一勺菜，同等重要。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Campus Calendar</span>
+        <h2 id="timeline-title">校园历：这一年里被记住的几件事</h2>
+        <p>校园生活有自己的时间表。开学、运动会、期中、毕业季，每一个节点都会带来不同的心情。以下按时间顺序整理了本年度的校园记忆，供你对照自己的学期节奏。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">9 月上旬</div>
+          <div>
+            <h3>开学第一天：操场点名与久违的吵闹</h3>
+            <p>新生报到、老生重逢，教学楼前的广场上堆满行李。校园女神刚走进校门就被三个社团同时递上宣传单，她笑着接过全部，说这是校园生活最标准的开场方式。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">10 月中旬</div>
+          <div>
+            <h3>秋季运动会：看台上的加油声比赛场更热闹</h3>
+            <p>三千米长跑最后两圈，全场都在喊同一个名字。摄影社趁机拍下了一整组看台特写，后来被做成了班级的纪念墙。那天的夕阳把跑道照成了金色。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11 月下旬</div>
+          <div>
+            <h3>期中之后：图书馆座位突然变得抢手</h3>
+            <p>自习室在傍晚六点就坐满。有人用一本摊开的书占座，有人干脆站着背书。校园生活总有这样的阶段，忙碌得毫无诗意，但回头看又觉得理所当然。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月上旬</div>
+          <div>
+            <h3>冬季校园市集：摊位与热饮的十二月</h3>
+            <p>校园中庭支起十余个小摊，卖手作明信片、热可可和旧书。校园女神把自己的校园照片做成一套明信片，很快被买光。这大概是最适合这个季节的校园活动。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月下旬</div>
+          <div>
+            <h3>期末前夕：教室里的纸笔声与倒计时</h3>
+            <p>走廊里的公告栏贴满复习安排，教室后墙的倒计时数字每天被划掉一个。大家在忙碌里互相借笔记、互相提醒吃饭。校园生活的踏实感，往往来自这种并肩作战。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于这个校园主题站，读者最常问的几个问题。点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            这个站点的校园内容来自哪里？
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>内容围绕校园生活的日常观察展开，涵盖课间、食堂、图书馆、社团与校园活动等场景，以轻松、温和的笔调记录那些容易被忽略的小事，不涉及真实个人隐私信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            “校园女神是我的人形马桶”这句话是什么意思？
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>它是同学之间一句带着玩笑意味的称呼，指向校园女神那种包容、随和、可以随时被依赖的性格。在这里，这句话被当作一种轻松的青春表达，用来承载校园生活里的幽默与亲近感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            我可以投稿自己的校园故事吗？
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。页面右下角的互动入口提供了投稿与反馈通道，你可以留下自己的校园片段、心情随笔或想分享的照片说明，我们会挑选适合的内容整理进日常手记栏目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            站内手记多久更新一次？
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>通常每周更新一到两篇，遇到开学期、运动会、市集等校园节点会加密更新。订阅校园来信后，新内容发布时会第一时间收到提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribe-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow" style="color:#ffe9b8;">Campus Letter</span>
+          <h2 id="subscribe-title">订阅校园来信，收下每周一份轻松日常</h2>
+          <p>每周一封，精选本周校园手记、人物小传与校园活动预告，不推送广告，随时可以退订。把你想起的那段校园时光，留给一个安静的阅读时刻。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label class="sr-only" for="subEmail">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="请输入常用邮箱" autocomplete="email">
+            <button type="submit">立即订阅</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>校园女神是我的人形马桶</h4>
+        <p>一个记录青春校园生活的轻松角落。我们写课间、写食堂、写图书馆第三排，也写那些被玩笑包裹的温柔瞬间。愿你在忙碌里，仍能想起自己的校园日常。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#stories">日常手记</a></li>
+          <li><a href="#people">人物志</a></li>
+          <li><a href="#timeline">校园历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>校园主题</h4>
+        <ul>
+          <li>青春校园日常</li>
+          <li>轻松治愈生活</li>
+          <li>校园人物群像</li>
+          <li>学期节奏记录</li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul>
+          <li><a href="#subscribe">订阅校园来信</a></li>
+          <li><a href="#stories">搜索手记</a></li>
+          <li><button class="fav-btn" type="button" id="shareLink" style="font-size:.88rem;">复制站内链接</button></li>
+          <li><button class="fav-btn" type="button" id="reportBtn" style="font-size:.88rem;">内容反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 校园女神是我的人形马桶 · 青春校园生活记录</span>
+      <span>页面内容为校园主题创作，仅供阅读欣赏</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果你发现页面内容有误，或想推荐一段校园故事，请在这里告诉我们。</p>
+    <label class="sr-only" for="reportText">反馈内容</label>
+    <textarea id="reportText" placeholder="写下你的反馈或校园故事线索…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="reportCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"校园女神是我的人形马桶",
+  "url":"https://campus-notes.example.com/",
+  "description":"青春校园生活记录站点，分享校园日常手记、人物志与学期活动，主打轻松治愈的校园氛围。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"校园女神是我的人形马桶",
+    "description":"校园生活主题内容创作团队"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"这个站点的校园内容来自哪里？",
+      "acceptedAnswer":{"@type":"Answer","text":"内容围绕校园生活的日常观察展开，涵盖课间、食堂、图书馆、社团与校园活动等场景。"}
+    },
+    {
+      "@type":"Question",
+      "name":"我可以投稿自己的校园故事吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"可以，页面提供了投稿与反馈通道，欢迎留下校园片段与心情随笔。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索与筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      if (matchTag && matchKw){ card.style.display = ''; shown++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.card .fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    subMsg.textContent = ok ? '订阅成功，校园来信会发送到 ' + email : '请输入有效的邮箱地址，再试一次。';
+    if (ok) subForm.reset();
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('站内链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('reportMask');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+    document.getElementById('reportText').value = '';
+    showToast(t ? '感谢反馈，我们会尽快查看' : '反馈内容为空，已取消提交');
+  });
+  mask.addEventListener('click', function(e){
+    if (e.target === mask){ mask.classList.remove('show'); mask.setAttribute('aria-hidden','true'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && mask.classList.contains('show')){
+      mask.classList.remove('show'); mask.setAttribute('aria-hidden','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
